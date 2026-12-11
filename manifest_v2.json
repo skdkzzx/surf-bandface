@@ -1,0 +1,74 @@
+{
+  "item": {
+    "id": "979802658995",
+    "restype": "watchface",
+    "name": "Surf",
+    "description": "Edge Surf小米手环表盘移植版，抬腕即玩\n\n三大经典模式：无尽冲浪、计时赛、绕标赛完整还原，包含闪电加速、跳台、护盾小狗、海怪追击及多款角色皮肤。\n触控 + 陀螺仪双操控：支持横拖转向、上滑刹停，也可开启手腕倾斜体感操控，内置低/中/高三档灵敏度与正反方向调节。\n三档视角自由缩放：支持远、中、近三档实时切换并自动记忆，宽屏大视野、窄屏更清晰。\n沉浸防误触体验：游戏中屏蔽系统上下滑干扰并保持屏幕常亮，吃道具、撞礁、过门均有震动反馈，暂停即可恢复系统手势。\n全服在线排行榜：手环本地直出二维码，微信扫码免注册即可上榜；同时自动保存三大模式历史最佳成绩，出门没带手机也能在「设置 → 上传最佳」随时补传\n\n【适配机型】 \n小米手环 9 / 9 Pro / 10 / 10 Pro / 11\n\n【交流与反馈】 \n游戏交流群：701592567 问题反馈：1583400854@qq.com 或直接在爱发电私信\n\n【说明】\n 慢速模式仅供练习，不计入全服正式排行榜。 原作《Surf》版权归微软所有。",
+    "preview": [
+      "media/01_modes_gameplay.png",
+      "media/03_settings_gyro.png",
+      "media/04_leaderboard_qr.png",
+      "media/05_copyright_disclaimer.png"
+    ],
+    "icon": "media/icon_512x512.png",
+    "cover": "media/cover_1200x800.png",
+    "author": [
+      {
+        "name": "skdkzzx",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电链接",
+      "url": "https://afdian.com/item/83916f16f57211f1b2ac525400c8052f?utm_source=copylink&utm_medium=link",
+      "icon": "link-simple"
+    },
+    {
+      "title": "排行榜",
+      "url": "https://skdkzzx.dpdns.org/public/surf_leaderboard.php",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.20",
+      "file_name": "downloads/Surf-Band9.face",
+      "versionCode": 65556
+    },
+    "xmb9p": {
+      "version": "1.0.20",
+      "file_name": "downloads/Surf-Band9Pro.face",
+      "versionCode": 65556
+    },
+    "xmb10": {
+      "version": "1.0.20",
+      "file_name": "downloads/Surf-Band10.face",
+      "versionCode": 65556
+    },
+    "xmb10nfc": {
+      "version": "1.0.20",
+      "file_name": "downloads/Surf-Band10.face",
+      "versionCode": 65556
+    },
+    "xmb10p": {
+      "version": "1.0.20",
+      "file_name": "downloads/Surf-Band10Pro.face",
+      "versionCode": 65556
+    },
+    "xmb11nfc": {
+      "version": "1.0.20",
+      "file_name": "downloads/Surf-Band11.face",
+      "versionCode": 65556
+    },
+    "xmb11": {
+      "version": "1.0.20",
+      "file_name": "downloads/Surf-Band11.face",
+      "versionCode": 65556
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
