@@ -28,39 +28,39 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "1.0.20",
+      "version": "1.0.22",
       "file_name": "downloads/Surf-Band9.face",
-      "versionCode": 65556
+      "versionCode": 65558
     },
     "xmb9p": {
-      "version": "1.0.20",
+      "version": "1.0.22",
       "file_name": "downloads/Surf-Band9Pro.face",
-      "versionCode": 65556
+      "versionCode": 65558
     },
     "xmb10": {
-      "version": "1.0.20",
+      "version": "1.0.22",
       "file_name": "downloads/Surf-Band10.face",
-      "versionCode": 65556
+      "versionCode": 65558
     },
     "xmb10nfc": {
-      "version": "1.0.20",
+      "version": "1.0.22",
       "file_name": "downloads/Surf-Band10.face",
-      "versionCode": 65556
+      "versionCode": 65558
     },
     "xmb10p": {
-      "version": "1.0.20",
+      "version": "1.0.22",
       "file_name": "downloads/Surf-Band10Pro.face",
-      "versionCode": 65556
+      "versionCode": 65558
     },
     "xmb11nfc": {
-      "version": "1.0.20",
+      "version": "1.0.22",
       "file_name": "downloads/Surf-Band11.face",
-      "versionCode": 65556
+      "versionCode": 65558
     },
     "xmb11": {
-      "version": "1.0.20",
+      "version": "1.0.22",
       "file_name": "downloads/Surf-Band11.face",
-      "versionCode": 65556
+      "versionCode": 65558
     }
   },
   "ext": {
